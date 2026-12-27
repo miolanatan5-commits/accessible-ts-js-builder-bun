@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TS/JS Builder</string>
+    <string name="title">TS/JS Builder with Bun</string>
+    <string name="status_ready">Status: ready. Install the Linux environment with Bun to start.</string>
+    <string name="status_installed">Status: environment installed, Bun ready.</string>
+    <string name="install">Install Linux environment with Bun, about 80 MB</string>
+    <string name="reinstall">Reinstall or repair environment and Bun</string>
+    <string name="filename">File name, example program.ts</string>
+    <string name="code">TypeScript or JavaScript code</string>
+    <string name="import_file">Import .ts or .js file</string>
+    <string name="example">Load TypeScript example</string>
+    <string name="save">Save code</string>
+    <string name="run">Run with Bun</string>
+    <string name="compile">Compile executable with Bun</string>
+    <string name="bundle">Build compiled JavaScript bundle</string>
+    <string name="run_exe">Run this phone\'s executable</string>
+    <string name="stop">Stop process</string>
+    <string name="clear">Clear output</string>
+    <string name="output">Output, line by line</string>
+    <string name="about">About</string>
+    <string name="about_text">TS/JS Builder 1.3, by Natan. Termux Linux environment via PRoot, Bun 1.5 from official Termux repository, Bun MIT license. Compiles executable for this phone, Linux, Windows or Mac, or all three PC targets at once, and exports to Downloads, ConstrutorTSJS folder, visible in the file manager. First PC compile downloads that system\'s Bun, needs internet, each executable is about 87 MB. No ads.</string>
+    <string name="need_install">Status: install the environment first.</string>
+    <string name="running">Status: running, please wait.</string>
+    <string name="done">Status: finished, exit code %1$d.</string>
+    <string name="saved">Status: code saved to %1$s.</string>
+    <string name="imported">Status: file imported, %1$s.</string>
+    <string name="error">Status: error, %1$s</string>
+    <string name="line">Line %1$d: %2$s</string>
+    <string name="installing">Status: installing environment and Bun, may take a while. Do not close the app.</string>
+    <string name="env_incomplete">Status: incomplete environment, missing %1$s. Tap reinstall or repair environment and Bun.</string>
+    <string name="target_current">Executable target, current: %1$s. Tap to choose</string>
+    <string name="target_phone">This phone, Android</string>
+    <string name="target_linux">Linux PC, x64</string>
+    <string name="target_windows">Windows PC, x64, .exe file</string>
+    <string name="target_mac">Mac Apple Silicon, arm64</string>
+    <string name="target_all">All three PC targets at once, Linux, Windows and Mac</string>
+    <string name="target_chosen">Status: target chosen, %1$s.</string>
+    <string name="compile_target">Compile executable for %1$s and export to Downloads</string>
+    <string name="export_exe">Export %1$s executables to Downloads, ConstrutorTSJS folder</string>
+    <string name="export_none">Status: no %1$s executable yet. Compile first.</string>
+    <string name="exporting">Status: exporting %1$d executable or executables to Downloads, please wait.</string>
+    <string name="exported">Status: exported to %1$s. Open it in the file manager, in Downloads, ConstrutorTSJS folder.</string>
+    <string name="exported_line">Exported: %1$s, %2$d MB</string>
+</resources>

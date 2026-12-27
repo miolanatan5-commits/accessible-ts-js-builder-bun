@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Constructor TS/JS</string>
+    <string name="title">Constructor TS/JS con Bun</string>
+    <string name="status_ready">Estado: listo. Instala el entorno Linux con Bun para empezar.</string>
+    <string name="status_installed">Estado: entorno instalado, Bun listo.</string>
+    <string name="install">Instalar entorno Linux con Bun, unos 80 MB</string>
+    <string name="reinstall">Reinstalar o reparar entorno y Bun</string>
+    <string name="filename">Nombre del archivo, ejemplo programa.ts</string>
+    <string name="code">Código TypeScript o JavaScript</string>
+    <string name="import_file">Importar archivo .ts o .js</string>
+    <string name="example">Cargar ejemplo en TypeScript</string>
+    <string name="save">Guardar código</string>
+    <string name="run">Ejecutar con Bun</string>
+    <string name="compile">Compilar ejecutable con Bun</string>
+    <string name="bundle">Generar JavaScript compilado, bundle</string>
+    <string name="run_exe">Ejecutar el ejecutable de este teléfono</string>
+    <string name="stop">Detener proceso</string>
+    <string name="clear">Limpiar salida</string>
+    <string name="output">Salida, línea por línea</string>
+    <string name="about">Acerca de</string>
+    <string name="about_text">Constructor TS/JS 1.3, por Natan. Entorno Linux Termux vía PRoot, Bun 1.5 del repositorio oficial Termux, licencia MIT de Bun. Compila ejecutable para este teléfono, Linux, Windows o Mac, o los tres de PC a la vez, y exporta a Descargas, carpeta ConstrutorTSJS, visible en el gestor de archivos. La primera compilación para PC descarga el Bun de ese sistema, necesita internet y cada ejecutable tiene unos 87 MB. Sin anuncios.</string>
+    <string name="need_install">Estado: instala el entorno primero.</string>
+    <string name="running">Estado: ejecutando, espera.</string>
+    <string name="done">Estado: terminó, código de salida %1$d.</string>
+    <string name="saved">Estado: código guardado en %1$s.</string>
+    <string name="imported">Estado: archivo importado, %1$s.</string>
+    <string name="error">Estado: error, %1$s</string>
+    <string name="line">Línea %1$d: %2$s</string>
+    <string name="installing">Estado: instalando entorno y Bun, puede tardar. No cierres la aplicación.</string>
+    <string name="env_incomplete">Estado: entorno incompleto, falta %1$s. Toca en reinstalar o reparar entorno y Bun.</string>
+    <string name="target_current">Destino del ejecutable, actual: %1$s. Toca para elegir</string>
+    <string name="target_phone">Este teléfono, Android</string>
+    <string name="target_linux">Linux de PC, x64</string>
+    <string name="target_windows">Windows de PC, x64, archivo .exe</string>
+    <string name="target_mac">Mac Apple Silicon, arm64</string>
+    <string name="target_all">Los tres de PC a la vez, Linux, Windows y Mac</string>
+    <string name="target_chosen">Estado: destino elegido, %1$s.</string>
+    <string name="compile_target">Compilar ejecutable para %1$s y exportar a Descargas</string>
+    <string name="export_exe">Exportar ejecutables de %1$s a Descargas, carpeta ConstrutorTSJS</string>
+    <string name="export_none">Estado: ningún ejecutable de %1$s todavía. Compila primero.</string>
+    <string name="exporting">Estado: exportando %1$d ejecutable o ejecutables a Descargas, espera.</string>
+    <string name="exported">Estado: exportado a %1$s. Ábrelo con el gestor de archivos, en Descargas, carpeta ConstrutorTSJS.</string>
+    <string name="exported_line">Exportado: %1$s, %2$d MB</string>
+</resources>
