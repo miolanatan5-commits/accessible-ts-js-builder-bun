@@ -34,7 +34,7 @@ Honest status: version 1.3 added PC cross-compilation (Linux/Windows/Mac) and ex
 
 ## Install
 
-Download the APK from the GitHub Releases page of this repository and install it (Android may ask you to allow installing from your browser/file manager). Then open the app and tap **Install Linux environment with Bun**.
+**[Download the APK (version 1.3, 6.7 MB)](https://drive.google.com/uc?id=1zuYicWOYMNlJ3MFpIoXJTQ7wv5B5PLa2&export=download)** — public Google Drive link, no account needed ([view on Drive](https://drive.google.com/file/d/1zuYicWOYMNlJ3MFpIoXJTQ7wv5B5PLa2/view?usp=drivesdk)). Install it (Android may ask you to allow installing from your browser/file manager). Then open the app and tap **Install Linux environment with Bun**.
 
 Package: `com.natam.construtortsjs` · Version 1.3 · APK SHA-256: `420df9e5d74c16a4cfe8656672c88a4eb8e4bda37d05f2f66a38dd9c48ab5bed`
 
